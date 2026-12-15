@@ -1,0 +1,11 @@
+Fund_ID,Cost_Center,Allocated_Budget,Spent_To_Date,Remaining_Balance,Currency,Status
+FND001,PMO Operations Budget,250000,185000,65000,INR,Approved
+FND002,Project Alpha,500000,320000,180000,INR,Approved
+FND003,Project Beta,350000,210000,140000,INR,Approved
+FND004,Training and Certification,120000,45000,75000,INR,Approved
+FND005,Travel and Meetings,90000,52000,38000,INR,Under Review
+FND006,Software Licenses,160000,118000,42000,INR,Approved
+FND007,Office Supplies,45000,27000,18000,INR,Approved
+FND008,Risk Contingency,200000,0,200000,INR,Reserved
+FND009,Vendor Support,180000,95000,85000,INR,Approved
+FND010,Process Improvement,100000,30000,70000,INR,Pending Approval

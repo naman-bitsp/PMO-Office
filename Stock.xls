@@ -1,0 +1,11 @@
+Stock_ID,Item_Name,Current_Stock,Unit,Reorder_Level,Category
+STK001,A4 Paper,40,Reams,15,Stationery
+STK002,Blue Pens,120,Units,50,Stationery
+STK003,Sticky Notes,65,Packs,20,Stationery
+STK004,Whiteboard Markers,30,Packs,12,Stationery
+STK005,Printer Toner,8,Cartridges,3,Printing
+STK006,File Folders,90,Units,35,Records
+STK007,Visitor Badges,200,Units,80,Admin
+STK008,Name Plates,18,Units,6,Admin
+STK009,Meeting Notepads,55,Pads,25,Meetings
+STK010,Hand Sanitizer,24,Bottles,10,Facilities
